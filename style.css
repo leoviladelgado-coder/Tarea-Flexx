@@ -1,0 +1,23 @@
+.padre {
+  border: 5px solid #000;
+  width: 250px;
+  height: 500px;
+  box-sizing: border-box;
+  position: relative;
+
+
+}
+
+
+
+
+
+
+.contenedor {
+  background-color: rgb(255, 0, 0);
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  bottom: 50px;
+  left: 100px;
+}
